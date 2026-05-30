@@ -1,0 +1,35 @@
+# OpenCode / OCX local runtime files
+ocx.jsonc
+ocx.lock
+
+# Local package manager / dependency files
+node_modules/
+package-lock.json
+package.json
+bun.lock
+
+# Local plugin development / generated plugin artifacts
+plugin/
+
+# Local environment and secrets
+.env
+.env.*
+*.env
+secrets/
+.local/
+
+# Logs and cache
+*.log
+logs/
+.cache/
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
